@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    margin:auto ;
+}
+
+@font-face {
+    font-family: "Medio";
+    src: url("/fonts/Medio.otf") format("opentype");
+  }
+  
+  @font-face {
+    font-family: "Helmet";
+    src: url("/fonts/Helmet.otf") format("opentype");
+  }

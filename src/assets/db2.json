@@ -1,0 +1,154 @@
+[
+    {
+        "name": "Godrej Avenue eleven, MAHALAXMI- PRESIDENTAL ENCLAVE",
+        "bhk": "4 BHK",
+        "area": "1.55 HECTARES (3.85 ACRES )",
+        "price": "",
+        "ready": "",
+        "verified": "",
+        "bedrooms": "4 BED RESIDENCE TOWER",
+        "address": "Mahalaxmi",
+        "parking": "",
+        "description": "Presenting Godrej Avenue Eleven, Mahalaxmi. A fusion of modern aesthetics and timeless allure, your home echoes dreams and aspirations, a place where every moment is extraordinary.",
+        "amenities": [
+            "1.55 HECTARES (3.85 ACRES ) OF FREEHOLD LAND PARCEL",
+            "EXCLUSIVE 4 BED RESIDENCE TOWER",
+            "MULTIPLE PLAYCOURTS",
+            "INDULGENCES THAT REACH FOR THE STARS INFINITY-EDGE POOL, OBSERVATORY & LOUNGE"
+        ],
+        "other": "",
+        "imgurl": "/p1.jpg",
+        "location": "Mahalaxmi",
+        "facing": "",
+        "furnishing": "",
+        "imgurls": [
+            "/p1.jpg",
+            "/p2.jpg",
+            "/p3.jpg",
+            "/p4.jpg"
+        ]
+    },
+    {
+        "name": "LODHA, ALTAMOUNT",
+        "bhk": "3 & 4 BHK",
+        "area": "",
+        "price": "",
+        "ready": "",
+        "verified": "",
+        "bedrooms": "",
+        "address": "Altamount Road",
+        "parking": "",
+        "description": "Imagine a quiet 2 km-stretch on a hill in Mumbai’s most elite precinct, dotted with charming colonial-style bungalows and shaded avenues of green. Imagine a community bound together by wealth and power – of royal Indian princes, political leaders and pioneering industrialists. Imagine a neighbourhood that has retained its legendary charm long after the clang of hooves made way for the swish of alloy wheels. Imagine the finest address for the country’s most powerful. At the highest point of Altamount Road, a new landmark rises where once stood Washington House, former residence of the Consul General of the United States. Presiding over South Mumbai from its vantage point, Lodha Altamount is a vision in glass, providing its influential residents absolute privacy from the public gaze, while allowing unrestricted views of the Arabian Sea and the city beneath.",
+        "amenities": [
+            "A masterpiece from the maestro, Pablo Picasso, graces the lobby of Lodha Altamount.",
+            "A 25m outdoor swimming pool with a deck area provides the perfect retreat for the residents to unwind.",
+            "Be it a business dinner or an intimate dinner with friends, a perfect setting for entertaining guests in style.",
+            "A 12-seater cozy private cinema with state of the art technology.",
+            "A dedicated massage room for invigorating the senses.",
+            "Personalised fitness training and nutrition advice.",
+            "Nothing tops the rooftop pool & observatory with an idyllic setting and spectacular vistas for an evening of celebration."
+          ],
+        "other": "",
+        "imgurl": "/p5.jpg",
+        "location": "Altamount Road",
+        "facing": "",
+        "furnishing": "",
+        "imgurls": [
+            "/p5.jpg",
+            "/p6.jpg",
+            "/p7.jpg",
+            "/p8.jpg"
+        ]
+    },
+    {
+        "name": "OBEROI, ENIGMA,MULUND WEST",
+        "bhk": "3 & 4 BHK",
+        "area": "",
+        "price": "",
+        "ready": "Ready To Move In",
+        "verified": "",
+        "bedrooms": "",
+        "address": "Mulund West",
+        "parking": "",
+        "description": "In a city where space is at a premium, Enigma radiates elevated living. Defined by its spacious rooms, large living areas, and expansive outdoor amenities, it is a place where one truly has the space to be themselves. Designed in collaboration with world-renowned consultants, it is more than just a home. It is a sanctuary dedicated to elevated living. Our show flats in the towers are open. Come, experience Mulund’s best residences today.",
+        "amenities": [
+            "Golf Simulator",
+            "Skating Rink",
+            "Open Air Amphitheatre",
+            "Café",
+            "Jacuzzi",
+            "Gymnasium",
+            "Cricket Pitch",
+            "Futsal Court",
+            "Landscaped Garden",
+            "Party Lawn"
+          ],
+                "other": "",
+        "imgurl": "/p9.jpg",
+        "location": "Mulund West",
+        "facing": "",
+        "furnishing": "",
+        "imgurls": [
+            "/p9.jpg",
+            "/p10.jpg",
+            "/p11.jpg",
+            "/p12.jpg"
+        ]
+    },
+    {
+        "name": "RUSTOMJEE PARISHRAM",
+        "bhk": "3, 4 & 5 BHK",
+        "area": "",
+        "price": "",
+        "ready": "Under Construction",
+        "verified": "",
+        "bedrooms": "",
+        "address": "Pali Hill, Bandra (W), Mumbai",
+        "parking": "",
+        "description": "3, 4 & 5 BHK Luxury Apartments Pali Hill, Bandra (W), Mumbai Sizes: 1564 Sq. Ft. Onwards Status: Under Construction",
+        "amenities": [    "MINI THEATRE",
+        "Swimming pool",
+        "Gym",
+        "Forest walk"
+    ],
+        "other": "",
+        "imgurl": "/p13.jpg",
+        "location": "Pali Hill, Bandra (W), Mumbai",
+        "facing": "",
+        "furnishing": "",
+        "imgurls": [
+            "/p13.jpg",
+            "/p14.jpg",
+            "/p15.jpg",
+            "/p16.jpg"
+        ]
+    },
+    {
+        "name": "RUSTOMJEE",
+        "bhk": "1-5 BHK",
+        "area": "",
+        "price": "",
+        "ready": "",
+        "verified": "",
+        "bedrooms": "",
+        "address": "Blc annex , mumbai",
+        "parking": "",
+        "description": "",
+        "amenities": [
+            "Contains 23 properties approx",
+	"1-5 B.H.K"
+
+        ],
+        "other": "",
+        "imgurl": "/p17.jpg",
+        "location": "",
+        "facing": "",
+        "furnishing": "",
+        "imgurls": [
+            "/p17.jpg",
+            "/p18.jpg",
+            "/p19.jpg",
+            "/p20.jpg"
+        ]
+    }
+]
